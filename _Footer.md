@@ -1,4 +1,4 @@
-![Storyboard](https://github.com/CMPUT301F21T05/TheGreatGitastrophe/blob/b5ea670deabcca7b83c9fabc80da1c350fd50475/Storyboard.svg)
+![Storyboard](https://github.com/CMPUT301F21T05/TheGreatGitastrophe/blob/8debdefdedc73cff7e02a079a0a1ab73b9440bc6/UI-MOCKUP.svg)
 ![CRC Card](https://github.com/CMPUT301F21T05/TheGreatGitastrophe/blob/1c2df0e6e2d63d8907654d4cd4dce5c9fe3d5ef9/Habit.PNG)
 ![CRC Card](https://github.com/CMPUT301F21T05/TheGreatGitastrophe/blob/1c2df0e6e2d63d8907654d4cd4dce5c9fe3d5ef9/HabitList.PNG)
 ![CRC Card](https://github.com/CMPUT301F21T05/TheGreatGitastrophe/blob/1c2df0e6e2d63d8907654d4cd4dce5c9fe3d5ef9/HabitEvent.PNG)
