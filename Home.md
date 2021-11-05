@@ -1,5 +1,5 @@
 Welcome to the TheGreatGitastrophe wiki!
 
-Download Storyboard: https://github.com/CMPUT301F21T05/TheGreatGitastrophe/blob/b5ea670deabcca7b83c9fabc80da1c350fd50475/Storyboard.svg
+Download Storyboard: https://github.com/CMPUT301F21T05/TheGreatGitastrophe/blob/8debdefdedc73cff7e02a079a0a1ab73b9440bc6/UI-MOCKUP.svg
 
 Download UML: https://github.com/CMPUT301F21T05/TheGreatGitastrophe/blob/main/UML_diagram.svg
