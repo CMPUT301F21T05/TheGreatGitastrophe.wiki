@@ -5,4 +5,4 @@
 ![CRC Card](https://github.com/CMPUT301F21T05/TheGreatGitastrophe/blob/1c2df0e6e2d63d8907654d4cd4dce5c9fe3d5ef9/User.PNG)
 ![CRC Card](https://github.com/CMPUT301F21T05/TheGreatGitastrophe/blob/1c2df0e6e2d63d8907654d4cd4dce5c9fe3d5ef9/Profile.PNG)
 ![CRC Card](https://github.com/CMPUT301F21T05/TheGreatGitastrophe/blob/1c2df0e6e2d63d8907654d4cd4dce5c9fe3d5ef9/FriendList.PNG)
-![UML Diagram](https://github.com/CMPUT301F21T05/TheGreatGitastrophe/blob/main/UML_diagram.svg)
+![UML Diagram](https://github.com/CMPUT301F21T05/TheGreatGitastrophe/blob/main/UML_Diagram.svg)
